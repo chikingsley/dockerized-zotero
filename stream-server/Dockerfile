@@ -1,4 +1,4 @@
-FROM node:10.24.1-alpine
+FROM node:20-alpine
 
 # install packages
 RUN apk update && apk upgrade --no-cache && apk add --quiet git libc6-compat
@@ -10,4 +10,4 @@ WORKDIR /stream-server
 RUN git clone "https://github.com/zotero/stream-server.git" .
 RUN npm install --quiet
 
-CMD ["nodejs", "index.js"]
+CMD ["node", "index.js"]

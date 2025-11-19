@@ -1,4 +1,4 @@
-FROM node:7-alpine
+FROM node:20-alpine
 
 # install packages
 RUN apk update && apk upgrade --no-cache && apk add  git

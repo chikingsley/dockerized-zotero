@@ -92,7 +92,7 @@ $ ./staging/Zotero_VERSION/zotero(.exe)
 ![Sync](./doc/sync.png)
 
 
-### Usefull commands
+### Useful commands
 
 *Create new users*:
 ```bash
